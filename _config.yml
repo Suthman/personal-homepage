@@ -59,8 +59,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - exclude/
-  - start_local.sh
-  - validate_local.sh
+  - start-local.sh
+  - validate-local.sh
 
 defaults:
   # _posts
