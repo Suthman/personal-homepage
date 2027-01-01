@@ -17,5 +17,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Run Ruby version validation
+      - name: Validate Ruby version
         run: ./exclude/scripts/validate-ruby-version.sh

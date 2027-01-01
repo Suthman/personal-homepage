@@ -109,23 +109,27 @@ Custom extensions:
   - It is deployed on every push to the `main` branch (production)
   - For testing, it can be deployed manually from feature branches  
     Note: the branch must be explicitly mentioned in `github-pages` environment
+  - The Ruby version is validated with script [validate-ruby-version.sh](exclude/scripts/validate-ruby-version.sh) (see below)
   - ⚠️ **Attention**: PDF and BIB lastmod timestamps in the sitemap are overwritten via a post-build hack ⚠️
   - [postprocess-and-validate-llms-full.rb](exclude/scripts/postprocess-and-validate-llms-full.rb) substitutes config-params and validates that no liquid tags are contained in `llms-full.txt`
   - The published files and directories are validated using the Ruby script [validate-published-files.rb](exclude/scripts/validate-published-files.rb)
-  - [robots.txt](robots.txt) is validated using the Ruby script [validate-robots-txt.rb](exclude/scripts/validate-robots-txt.rb)
+  - The rules in [robots.txt](robots.txt) are validated using the Ruby script [validate-robots-txt.rb](exclude/scripts/validate-robots-txt.rb)
+  - The published files and directories are validated using the Ruby script [validate-published-files.rb](exclude/scripts/validate-published-files.rb)
   - The generated HTML pages are validated by `html-proofer` using the Ruby script [validate-html.rb](exclude/scripts/validate-html.rb)
+- Versions of `Ruby gems` and `Github Actions` are checked and updated with Dependabot **[dependabot.yml](.github/dependabot.yml)**
+- Version of `Ruby` is checked with **[ruby-validator.yml](.github/workflows/ruby-validator.yml)** regularly 
+  - Script [validate-ruby-version.sh](exclude/scripts/validate-ruby-version.sh) the latest `Ruby` version of the github action `ruby/setup-ruby` and compares it to [.ruby-version](.ruby-version)
 - Local development:
   - Use **[start-local.sh](./start-local.sh)** to start server locally! `./start-local.sh`  
+    - Clean jekyll build  `bundle exec jekyll clean`
     - Build pages and start the server `bundle exec jekyll serve --livereload`
   - Use **[validate-local.sh](./validate-local.sh)** to execute local validation: `./validate-local.sh`   
     ⚠️ **Attention**: site must have been built before, some scripts might fail locally
+    - Validate `Ruby`: `./exclude/scripts/validate-ruby-version.sh` 
     - Validate and postprocess `llms-full.txt`: `bundle exec ruby exclude/scripts/postprocess-and-validate-llms-full.rb`
     - Validate published files in `_site`: `bundle exec ruby exclude/scripts/validate-published-files.rb`
     - Validate `robots.txt`: `bundle exec ruby exclude/scripts/validate-robots-txt.rb`
     - Validate HTML: `bundle exec ruby exclude/scripts/validate-html.rb --swap-localhost`
-- Versions of `Ruby gems` and `Github Actions` are checked and updated with Dependabot **[dependabot.yml](.github/dependabot.yml)**
-- Version of `Ruby` is checked with **[ruby-validator.yml](.github/workflows/ruby-validator.yml)**
-  - Script [validate-ruby-version.sh](exclude/scripts/validate-ruby-version.sh) the latest `Ruby` version of the github action `ruby/setup-ruby` and compares it to [.ruby-version](.ruby-version)
 
 
 ### 🌐 Web Access, SEO, and LLM Optimization
