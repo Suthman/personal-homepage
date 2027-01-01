@@ -26,10 +26,14 @@ if [[ "$CURRENT_VERSION" != "$REQUIRED_VERSION"* ]]; then
   echo -e "${RED}[CRITICAL ERROR] Ruby version mismatch!${NC}"
   echo -e "Required version (from .ruby-version): ${BLUE}$REQUIRED_VERSION${NC}"
   echo -e "Currently active Ruby version:        ${RED}$CURRENT_VERSION${NC}"
-  echo -e "Please switch your Ruby version using your version manager, e.g. 'rbenv install'."
+  echo -e "Please switch your Ruby version using your version manager, e.g. 'rbenv install' after 'git -C \"\$(rbenv root)\"/plugins/ruby-build pull'."
   exit 1
 fi
 echo -e "${GREEN}[SUCCESS] Ruby version verified ($CURRENT_VERSION).${NC}"
+
+# Clean build
+echo -e "${BLUE}Clean Jekyll build...${NC}\n"
+bundle exec jekyll clean
 
 # Execute the Jekyll server command
 echo -e "${BLUE}Starting Jekyll server with LiveReload...${NC}\n"

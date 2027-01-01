@@ -2,6 +2,7 @@
 
 # Define scripts in a list (array)
 SCRIPTS=(
+  "./exclude/scripts/validate-ruby-version.sh"
   "bundle exec ruby exclude/scripts/postprocess-and-validate-llms-full.rb"
   "bundle exec ruby exclude/scripts/validate-published-files.rb"
   "bundle exec ruby exclude/scripts/validate-robots-txt.rb"

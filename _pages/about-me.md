@@ -18,7 +18,7 @@ A look at my professional development — from university to where I am today.
 
 ### IT Architect and Software Engineer at REWE digital (since October 2011)
 
-Since October 2011, I have been part of [REWE digital](https://www.rewe-digital.com/en), the largest IT service provider of the [REWE Group](https://www.rewe-group.com/en/). During this time, the company has undergone a massive organizational and cultural transformation:
+Since October 2011, I have been part of [REWE digital](https://www.rewe-digital.com/en), the largest IT service provider of the [REWE GROUP](https://www.rewe-group.com/en/). During this time, the company has undergone a massive organizational and cultural transformation:
 
 - It evolved from a classical silo-based organization into a modern, functionally oriented product organization with cross-functional teams that develop and operate their systems end-to-end.
 - The guiding principle became “You build it, you run it, you fix it” — an evolution of Werner Vogels’ well-known “You build it, you run it” philosophy.
