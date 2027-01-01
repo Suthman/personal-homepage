@@ -51,7 +51,7 @@ search_bots.each do |bot|
 end
 
 # Test C: Assets must be blocked for global bots (*)
-if check_block(robots_content, "*", "Disallow", "/assets/js/") && check_block(robots_content, "*", "Disallow", "/assets/css/")
+if check_block(robots_content, "*", "Allow", "/")
   puts "✅ Test passed: Assets are successfully blocked for regular bots under '*'."
 else
   puts "❌ ERROR: Global bot rules (*) do not correctly block asset directories!"

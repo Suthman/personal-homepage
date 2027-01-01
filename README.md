@@ -159,6 +159,7 @@ Custom extensions:
 
 - [Font AWESOME - free-collection](https://fontawesome.com/search?ic=free-collection)
 - Find Ruby dependencies on [rubygems.org](https://rubygems.org/)
+- [MailTester - test the deliverability of mail configurations](https://mail-tester.com/)
 - Useful resources related to Minimal Mistakes:
   - [Minimal Mistakes GitHub](https://github.com/mmistakes/minimal-mistakes)
   - [Minimal Mistakes Documentation](https://mmistakes.github.io/minimal-mistakes/)

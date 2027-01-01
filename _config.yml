@@ -1,9 +1,9 @@
 title: "Christoph Mies"
 subtitle: "IT Architect"
 description: "Blog · Publications · Professional Journey"
-og_image: /assets/images/author-photo.jpg # image used when sharing links. Can be a logo or portait. ATTENTION: also check og_image when updating!
+og_image: /assets/images/author-photo.jpg # image used when sharing links. Can be a logo or portrait. ATTENTION: also check og_image when updating!
 
-url: "https://christoph-mies.de" # ATTENTION: Also check social-links when changing!
+url: "https://christoph-mies.de"
 baseurl: "" # ATTENTION: check links within this config (e.g. in footer and social-links) when changing!
 
 minimal_mistakes_skin: "default" # "default" "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
@@ -107,7 +107,6 @@ social:
   links:
   - "https://de.linkedin.com/in/christoph-mies-459042177" # ATTENTION: Also check author_links and legal-page when changing!
   - "https://www.xing.com/profile/Christoph_Mies3"  # ATTENTION: Also check author_links and legal-page when changing!
-  - "https://christoph-mies.de"  # ATTENTION: Also check url and baseurl when changing!
 
 atom_feed: 
   hide: true # not rendered anyway as long as search is active. So I put RSS feed to footer explicitly
@@ -116,4 +115,4 @@ comments:
   provider: custom
 
 footer:
-  extra_footer_content: '© 2026 Christoph Mies &#124; <a href="/feed.xml"><i class="fas fa-square-rss" style="color: #ee802f;"></i> RSS Feed</a> &#124; <a href="/legal/"><i class="fas fa-scale-balanced"></i> Imprint and privacy policy</a> &#124; <a href="/legal/"><i class="fas fa-scale-balanced"></i> Impressum und Datenschutzerklärung</a>'
+  extra_footer_content: '© 2026 - 2027 Christoph Mies &#124; <a href="/feed.xml"><i class="fas fa-square-rss" style="color: #ee802f;"></i> RSS Feed</a> &#124; <a href="/legal/"><i class="fas fa-scale-balanced"></i> Imprint and privacy policy</a> &#124; <a href="/legal/"><i class="fas fa-scale-balanced"></i> Impressum und Datenschutzerklärung</a>'

@@ -42,7 +42,6 @@ Allow: /llms-full.txt
 
 # 3. Grant access for all other bots
 User-agent: *
-Disallow: /assets/js/
-Disallow: /assets/css/
+Allow: /
 
 Sitemap: {{ site.url }}/sitemap.xml
