@@ -49,7 +49,7 @@ jobs:
           JEKYLL_ENV: production
 
       - name: Validate llms-full.txt
-        run: bundle exec ruby exclude/postprocess_and_validate_llms_full.rb
+        run: bundle exec ruby exclude/scripts/postprocess-and-validate-llms-full.rb
 
       - name: Fix PDF Timestamps in Sitemap
         run: |
@@ -95,14 +95,14 @@ jobs:
           "
 
       - name: validate published files and directories
-        run: bundle exec ruby exclude/validate-published-files.rb
+        run: bundle exec ruby exclude/scripts/validate-published-files.rb
 
       - name: validate robots.txt
-        run: bundle exec ruby exclude/validate-robots-txt.rb
+        run: bundle exec ruby exclude/scripts/validate-robots-txt.rb
 
       - name: Validate HTML
         if: ${{ github.event.inputs.skip_html_validation != 'true' }}
-        run: bundle exec ruby exclude/validate-html.rb
+        run: bundle exec ruby exclude/scripts/validate-html.rb
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

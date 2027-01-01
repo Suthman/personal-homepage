@@ -2,10 +2,10 @@
 
 # Define scripts in a list (array)
 SCRIPTS=(
-  "bundle exec ruby exclude/postprocess_and_validate_llms_full.rb"
-  "bundle exec ruby exclude/validate-published-files.rb"
-  "bundle exec ruby exclude/validate-robots-txt.rb"
-  "bundle exec ruby exclude/validate-html.rb --swap-localhost" # will opften fail locally -> execute at last!
+  "bundle exec ruby exclude/scripts/postprocess-and-validate-llms-full.rb"
+  "bundle exec ruby exclude/scripts/validate-published-files.rb"
+  "bundle exec ruby exclude/scripts/validate-robots-txt.rb"
+  "bundle exec ruby exclude/scripts/validate-html.rb --swap-localhost" # will opften fail locally -> execute at last!
 )
 
 # Loop through each script in the list
